@@ -43,7 +43,7 @@ dependencies:
   easy_localization: ^3.0.8
   
   # Environment variables
-  flutter_dotenv: ^6.0.1
+  flutter_dotenv: ^6.0.2
 
   # State management
   flutter_riverpod: ^3.5.0
@@ -51,7 +51,7 @@ dependencies:
   # Encrypted storage for the auth token (Keychain / Keystore)
   flutter_secure_storage: ^11.2.0
   image_picker: ^1.2.4
-  flutter_svg: ^2.3.0
+  flutter_svg: ^2.5.1
   http_parser: ^4.1.2
   google_sign_in: ^7.2.0
   google_sign_in_web: ^1.1.3
